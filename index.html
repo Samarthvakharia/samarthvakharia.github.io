@@ -1,1 +1,270 @@
-Welcome Our Portfolio
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NovaTech | Startup Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #0b1020;
+    color: white;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background: #11182b;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #7c8cff;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 15px;
+}
+
+nav a:hover {
+    color: #7c8cff;
+}
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 60px 10%;
+    background: radial-gradient(circle at top, #202c55, #0b1020 65%);
+}
+
+.hero h1 {
+    font-size: clamp(38px, 6vw, 65px);
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #8294ff;
+}
+
+.hero p {
+    color: #b8c0d8;
+    font-size: 18px;
+    max-width: 650px;
+    margin: auto;
+    line-height: 1.7;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 14px 30px;
+    background: #6478ff;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: .3s;
+}
+
+.btn:hover {
+    background: #8294ff;
+    transform: translateY(-3px);
+}
+
+section {
+    padding: 85px 8%;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 35px;
+    margin-bottom: 45px;
+}
+
+.about {
+    text-align: center;
+    max-width: 850px;
+    margin: auto;
+    color: #b8c0d8;
+    line-height: 1.8;
+}
+
+.services, .projects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: #151e34;
+    padding: 30px;
+    border: 1px solid #283451;
+    border-radius: 14px;
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    border-color: #7185ff;
+}
+
+.card h3 {
+    color: #8b9aff;
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: #b8c0d8;
+    line-height: 1.6;
+}
+
+.contact {
+    text-align: center;
+    background: #11182b;
+}
+
+.contact p {
+    color: #b8c0d8;
+    margin-top: 15px;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #9da8c5;
+    background: #080d19;
+}
+
+@media(max-width: 650px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 0 7px;
+        font-size: 13px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">NovaTech.</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <div>
+        <h1>Building the <span>Future</span><br>Through Technology</h1>
+        <p>
+            We are a technology-driven startup creating innovative
+            digital solutions that help businesses grow, scale and succeed.
+        </p>
+        <a href="#projects" class="btn">Explore Our Work</a>
+    </div>
+</section>
+
+<section id="about">
+    <h2 class="section-title">About Our Startup</h2>
+    <p class="about">
+        NovaTech is an innovative technology startup focused on
+        developing modern software, web applications and digital
+        experiences. Our mission is to transform ideas into powerful
+        digital products using creativity and technology.
+    </p>
+</section>
+
+<section id="services">
+    <h2 class="section-title">Our Services</h2>
+
+    <div class="services">
+        <div class="card">
+            <h3>Web Development</h3>
+            <p>Modern, responsive and scalable websites for businesses.</p>
+        </div>
+
+        <div class="card">
+            <h3>Mobile Applications</h3>
+            <p>Smart mobile applications designed for better user experiences.</p>
+        </div>
+
+        <div class="card">
+            <h3>AI Solutions</h3>
+            <p>Intelligent automation and AI-powered business solutions.</p>
+        </div>
+
+        <div class="card">
+            <h3>UI/UX Design</h3>
+            <p>Creative and user-friendly digital product experiences.</p>
+        </div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2 class="section-title">Featured Projects</h2>
+
+    <div class="projects">
+        <div class="card">
+            <h3>Project One</h3>
+            <p>A smart business management platform.</p>
+            <a href="#" class="btn">View Project</a>
+        </div>
+
+        <div class="card">
+            <h3>Project Two</h3>
+            <p>An innovative e-commerce web application.</p>
+            <a href="#" class="btn">View Project</a>
+        </div>
+
+        <div class="card">
+            <h3>Project Three</h3>
+            <p>An AI-powered productivity solution.</p>
+            <a href="#" class="btn">View Project</a>
+        </div>
+    </div>
+</section>
+
+<section class="contact" id="contact">
+    <h2 class="section-title">Let's Build Something Great</h2>
+    <p>Have an idea? Let's turn it into reality.</p>
+    <a href="mailto:hello@example.com" class="btn">
+        Contact Us
+    </a>
+</section>
+
+<footer>
+    <p>© 2027 Arham Enterprise. All Rights Reserved.</p>
+    <p>Built with passion and technology.</p>
+</footer>
+
+</body>
+</html>
