@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ARHAM ENTERPRISE - Restaurant POS & Kitchen Software Brochure</title>
+  <link rel="icon" href="favicon.png" />
+  <style>
+    @page {
+      size: A4;
+      margin: 0;
+    }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    }
+    body {
+      background: #e5e7eb;
+      display: flex;
+      justify-content: center;
+      padding: 20px;
+    }
+    .page {
+      width: 210mm;
+      height: 297mm;
+      background: #ffffff;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      overflow: hidden;
+    }
+    /* Header Banner */
+    .header {
+      background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+      color: #ffffff;
+      padding: 28px 36px;
+      border-bottom: 5px solid #f97316;
+    }
+    .brand-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 14px;
+    }
+    .brand-name {
+      font-size: 26px;
+      font-weight: 800;
+      letter-spacing: 1px;
+      color: #f97316;
+    }
+    .badge {
+      background: rgba(249, 115, 22, 0.15);
+      border: 1px solid #f97316;
+      color: #fdba74;
+      padding: 5px 12px;
+      border-radius: 20px;
+      font-size: 11px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+    .hero-title {
+      font-size: 24px;
+      font-weight: 700;
+      line-height: 1.25;
+      margin-bottom: 8px;
+    }
+    .hero-sub {
+      font-size: 13.5px;
+      color: #cbd5e1;
+      line-height: 1.45;
+    }
+
+    /* Main Content */
+    .content {
+      padding: 24px 36px;
+      flex-grow: 1;
+    }
+    .section-title {
+      font-size: 15px;
+      font-weight: 700;
+      color: #0f172a;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      border-left: 4px solid #f97316;
+      padding-left: 10px;
+      margin-bottom: 14px;
+    }
+
+    /* 4 Key Benefits Grid */
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      margin-bottom: 22px;
+    }
+    .card {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 8px;
+      padding: 14px;
+    }
+    .card h3 {
+      font-size: 14px;
+      color: #1e293b;
+      margin-bottom: 5px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .card p {
+      font-size: 12px;
+      color: #475569;
+      line-height: 1.45;
+    }
+
+    /* Screenshot Placeholder Strip */
+    .preview-strip {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      margin-bottom: 22px;
+    }
+    .screen-box {
+      border: 2px dashed #cbd5e1;
+      background: #f1f5f9;
+      border-radius: 8px;
+      height: 330px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 10px;
+      color: #64748b;
+      font-size: 12px;
+    }
+    .screen-box strong {
+      color: #334155;
+      margin-bottom: 4px;
+    }
+
+    /* Features List */
+    .features-box {
+      background: #fff7ed;
+      border: 1px solid #fed7aa;
+      border-radius: 8px;
+      padding: 16px 20px;
+      margin-bottom: 20px;
+    }
+    .features-list {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px 18px;
+      list-style: none;
+    }
+    .features-list li {
+      font-size: 12.2px;
+      color: #1e293b;
+      position: relative;
+      padding-left: 18px;
+      line-height: 1.4;
+    }
+    .features-list li::before {
+      content: "✔";
+      position: absolute;
+      left: 0;
+      color: #ea580c;
+      font-weight: bold;
+    }
+
+    /* Launch Offer Banner */
+    .offer-banner {
+      background: #0f172a;
+      color: #ffffff;
+      border-radius: 8px;
+      padding: 14px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .offer-banner h4 {
+      color: #f97316;
+      font-size: 14px;
+      margin-bottom: 3px;
+    }
+    .offer-banner p {
+      font-size: 12px;
+      color: #e2e8f0;
+    }
+    .offer-tag {
+      background: #f97316;
+      color: #ffffff;
+      font-weight: 700;
+      font-size: 12px;
+      padding: 8px 14px;
+      border-radius: 6px;
+      white-space: nowrap;
+    }
+
+    /* Footer */
+    .footer {
+      background: #f1f5f9;
+      border-top: 1px solid #cbd5e1;
+      padding: 18px 36px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 12px;
+      color: #334155;
+    }
+    .footer-left strong {
+      font-size: 14px;
+      color: #0f172a;
+      display: block;
+      margin-bottom: 2px;
+    }
+    .footer-right {
+      text-align: right;
+      line-height: 1.5;
+    }
+
+    @media print {
+      body {
+        background: none;
+        padding: 0;
+      }
+      .page {
+        box-shadow: none;
+        width: 100%;
+        height: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <!-- HEADER -->
+    <div class="header">
+      <div class="brand-row">
+        <div class="brand-name"><a href="#top"><img src="logo-light.png" alt="ARHAM ENTERPRISE" width="200"/></a></div>
+        <div class="badge">Restaurant POS &amp; Kitchen Suite</div>
+      </div>
+      <div class="hero-title">Fast, Reliable &amp; Custom-Fit Billing Software for Restaurants, Cafés &amp; Cloud Kitchens</div>
+      <div class="hero-sub">Stop losing money to slow counter billing, missed kitchen orders, and stock pilferage. Run your entire outlet smoothly with direct local engineering support.</div>
+    </div>
+
+    <!-- BODY -->
+    <div class="content">
+      <div class="section-title">Why Restaurant Owners Switch to Us</div>
+      <div class="grid-2">
+        <div class="card">
+          <strong><img src="pos_admin.png" width="330"/></strong>
+          <h3>⚡ 3-Click Fast Billing &amp; KOT</h3>
+          <p>Generate GST/non-GST bills and send instant Kitchen Order Tickets (KOT) during peak rush hours without lag.</p>
+        </div>
+        <div class="card">
+          <strong><img src="pos_admin_kot.png" width="330"/></strong>
+          <h3>👨‍🍳 Live Kitchen Display / KOT App</h3>
+          <p>Zero confusion between captains and chefs. Track table status, preparation queues, and takeaway orders in real time.</p>
+        </div>
+        <div class="card">
+          <h3>📦 Smart Stock &amp; Recipe Tracking</h3>
+          <p>Automatically deduct raw ingredients as dishes sell and get low-stock alerts before items run out.</p>
+        </div>
+        <div class="card">
+          <h3>🛠️ 100% Custom-Fit to Your Rules</h3>
+          <p>Need a custom bill format, combo rule, or WhatsApp report? Our in-house developers customize it directly for you.</p>
+        </div>
+      </div>
+
+      <!-- SCREENSHOTS AREA -->
+      <div class="preview-strip">
+        <div class="screen-box">
+          <strong><img src="pos_guest.png" height="320"/></strong>
+        </div>
+        <div class="screen-box">
+          <strong><img src="pos_admin.png" width="350"/></strong>
+          <strong><img src="pos_admin_kot.png" width="350"/></strong>
+        </div>
+      </div>
+
+      <div class="section-title">Complete System Modules</div>
+      <div class="features-box">
+        <ul class="features-list">
+          <li>Dine-In Table Management, Takeaway &amp; Delivery</li>
+          <li>Thermal Printer &amp; Support</li>
+          <li>Role-Based Staff Login (Owner, Cashier, Captain, Kitchen)</li>
+          <li>Daily Cash, UPI, Card &amp; GST Summary Reports</li>
+          <li>Item-Wise Sales, Profit &amp; Expense Tracking</li>
+          <li>Owner Admin Panel for Full Business Control</li>
+        </ul>
+      </div>
+
+      <!-- LAUNCH OFFER -->
+      <div class="offer-banner">
+        <div>
+          <h4>🎁 Special Local Business Launch Package</h4>
+          <p>Includes Free Live Counter Demo + Free Full Menu Upload + Dedicated On-Site &amp; Phone Support</p>
+        </div>
+        <div class="offer-tag">BOOK FREE DEMO</div>
+      </div>
+    </div>
+
+    <!-- FOOTER -->
+    <div class="footer">
+      <div class="footer-left">
+        <strong>Arham Enterprise</strong>
+        <span>Registered MSME (Udyam) &bull; GSTIN: 24ARZPV0403A1ZX</span><br />
+        <span>Location: Naranpura, Ahmedabad</span>
+      </div>
+      <div class="footer-right">
+        <strong>Call / WhatsApp: +91 9601124489</strong></br>
+        <span>Email: samarthvakharia@gmail.com</span>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
