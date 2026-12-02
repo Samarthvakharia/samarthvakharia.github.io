@@ -1,452 +1,270 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Arham Enterprise | Restaurant POS, Booking & Automobile Apps – Ahmedabad</title>
-<meta name="description" content="Arham Enterprise builds restaurant POS & kitchen software, table booking apps and automobile purchase apps. Custom-fit, with direct local support in Ahmedabad." />
-<link rel="icon" href="assets/favicon.png" />
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Arham EnterPrise | Startup Portfolio</title>
+
 <style>
-:root{
-  --navy-950:#060b1a; --navy-900:#0a1226; --navy-800:#0f1b3a; --navy-700:#16264d;
-  --gold-300:#f3dc93; --gold-400:#e6c15a; --gold-500:#c99a2e; --gold-600:#a97c1a;
-  --ivory:#f7f1e2; --ivory-dim:#cfc7b2; --ink:#14203f;
-  --gold-grad:linear-gradient(120deg,#a97c1a 0%,#e6c15a 35%,#f6e7a8 50%,#d4a935 70%,#a97c1a 100%);
-  --serif:'Cormorant Garamond',Georgia,serif; --sans:'Inter',system-ui,sans-serif;
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+    scroll-behavior: smooth;
 }
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:var(--sans);background:var(--navy-900);color:var(--ivory);line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-img,video{max-width:100%;display:block}
-a{color:inherit;text-decoration:none}
-.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
-section{padding:110px 0;position:relative}
-.gold-text{background:var(--gold-grad);-webkit-background-clip:text;background-clip:text;color:transparent}
-.eyebrow{font-size:12px;letter-spacing:.32em;text-transform:uppercase;color:var(--gold-400);font-weight:600;display:inline-flex;align-items:center;gap:14px;margin-bottom:18px}
-.eyebrow::before,.eyebrow::after{content:"";width:34px;height:1px;background:var(--gold-500)}
-h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.1}
-h2{font-size:clamp(34px,5vw,56px);margin-bottom:18px}
-.lead{color:var(--ivory-dim);font-size:17px;max-width:680px}
-.center{text-align:center}.center .lead{margin-inline:auto}
-.divider{height:1px;background:linear-gradient(90deg,transparent,var(--gold-500),transparent);border:0;opacity:.6}
 
-/* Buttons */
-.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 30px;border-radius:999px;font-weight:600;font-size:14px;letter-spacing:.06em;text-transform:uppercase;transition:.3s;cursor:pointer;border:0}
-.btn-gold{background:var(--gold-grad);background-size:200% 100%;color:var(--navy-950);box-shadow:0 10px 30px rgba(201,154,46,.3)}
-.btn-gold:hover{background-position:100% 0;transform:translateY(-2px);box-shadow:0 14px 40px rgba(201,154,46,.5)}
-.btn-ghost{border:1px solid var(--gold-500);color:var(--gold-300);background:transparent}
-.btn-ghost:hover{background:rgba(201,154,46,.12);transform:translateY(-2px)}
-
-/* Nav */
-nav{position:fixed;inset:0 0 auto 0;z-index:50;transition:.35s;padding:14px 0}
-nav.scrolled{background:rgba(6,11,26,.88);backdrop-filter:blur(14px);border-bottom:1px solid rgba(201,154,46,.25);padding:8px 0}
-.nav-in{display:flex;align-items:center;justify-content:space-between}
-.nav-in img{height:46px;width:auto}
-.nav-links{display:flex;gap:30px;align-items:center}
-.nav-links a{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--ivory-dim);transition:.2s}
-.nav-links a:hover{color:var(--gold-300)}
-.nav-links .btn{padding:10px 22px;color:var(--navy-950)}
-.nav-links .btn:hover{color:var(--navy-950)}
-.burger{display:none;background:none;border:0;color:var(--gold-300);font-size:28px;cursor:pointer}
-
-/* Hero */
-.hero{min-height:100vh;display:flex;align-items:center;padding:140px 0 90px;
-  background:
-   radial-gradient(900px 500px at 85% 10%,rgba(201,154,46,.16),transparent 60%),
-   radial-gradient(700px 500px at 0% 100%,rgba(38,64,140,.35),transparent 60%),
-   linear-gradient(180deg,var(--navy-950),var(--navy-900));overflow:hidden}
-.hero::before{content:"";position:absolute;inset:0;opacity:.07;
-  background-image:repeating-linear-gradient(45deg,var(--gold-400) 0 1px,transparent 1px 46px),repeating-linear-gradient(-45deg,var(--gold-400) 0 1px,transparent 1px 46px)}
-.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:center;position:relative}
-.hero h1{font-size:clamp(44px,6.4vw,88px);margin-bottom:24px}
-.hero h1 em{font-style:italic}
-.hero p.lead{margin-bottom:36px;font-size:18px}
-.cta-row{display:flex;gap:16px;flex-wrap:wrap}
-.hero-card{position:relative;padding:14px;border-radius:22px;background:linear-gradient(145deg,rgba(230,193,90,.55),rgba(201,154,46,.08) 40%,rgba(230,193,90,.5));box-shadow:0 40px 90px rgba(0,0,0,.55)}
-.hero-card .inner{border-radius:14px;background:var(--navy-800);padding:42px 30px;text-align:center}
-.hero-card img{width:100%;margin-bottom:10px}
-.hero-card .tag{font-family:var(--serif);font-style:italic;font-size:22px;color:var(--gold-300)}
-.hero-card::after{content:"";position:absolute;inset:-30px;border:1px solid rgba(201,154,46,.25);border-radius:34px;z-index:-1}
-.trust{display:flex;gap:30px;flex-wrap:wrap;margin-top:44px;padding-top:28px;border-top:1px solid rgba(201,154,46,.25)}
-.trust div{font-size:13px;color:var(--ivory-dim);display:flex;gap:10px;align-items:center}
-.trust b{color:var(--gold-400);font-size:18px}
-
-/* Marquee strip */
-.strip{background:var(--gold-grad);color:var(--navy-950);padding:16px 0;overflow:hidden;white-space:nowrap}
-.strip div{display:inline-block;animation:slide 32s linear infinite;font-family:var(--serif);font-size:22px;font-weight:700;letter-spacing:.04em}
-.strip span{margin:0 26px}
-@keyframes slide{to{transform:translateX(-50%)}}
-
-/* Products */
-.products{background:var(--navy-900)}
-.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:60px}
-.product{position:relative;padding:38px 32px;border-radius:20px;background:linear-gradient(160deg,var(--navy-800),var(--navy-950));border:1px solid rgba(201,154,46,.28);transition:.4s;overflow:hidden}
-.product::before{content:"";position:absolute;inset:0 0 auto 0;height:3px;background:var(--gold-grad)}
-.product:hover{transform:translateY(-8px);border-color:var(--gold-400);box-shadow:0 26px 60px rgba(0,0,0,.5),0 0 40px rgba(201,154,46,.12)}
-.ico{width:62px;height:62px;border-radius:16px;display:grid;place-items:center;font-size:28px;margin-bottom:22px;background:rgba(201,154,46,.12);border:1px solid rgba(201,154,46,.45)}
-.product h3{font-size:30px;margin-bottom:10px;color:var(--gold-300)}
-.product p{color:var(--ivory-dim);font-size:15px;margin-bottom:18px}
-.product ul{list-style:none;font-size:14px}
-.product li{padding:7px 0 7px 26px;position:relative;border-top:1px dashed rgba(201,154,46,.2)}
-.product li::before{content:"◆";position:absolute;left:0;color:var(--gold-500);font-size:10px;top:12px}
-.flag{position:absolute;top:18px;right:18px;font-size:10px;letter-spacing:.18em;text-transform:uppercase;background:var(--gold-grad);color:var(--navy-950);padding:4px 10px;border-radius:999px;font-weight:700}
-
-/* Video */
-.demo{background:radial-gradient(800px 400px at 50% 0%,rgba(201,154,46,.12),transparent 70%),var(--navy-950)}
-.video-frame{margin:56px auto 0;max-width:980px;padding:12px;border-radius:24px;background:linear-gradient(145deg,#e6c15a,#7a5a12 45%,#f3dc93);box-shadow:0 40px 100px rgba(0,0,0,.6),0 0 80px rgba(201,154,46,.15)}
-.video-frame video{width:100%;border-radius:14px;background:#000;aspect-ratio:16/9}
-.video-cap{text-align:center;margin-top:22px;font-family:var(--serif);font-style:italic;font-size:22px;color:var(--gold-300)}
-
-/* Why people use */
-.why{background:var(--ivory);color:var(--ink)}
-.why .eyebrow{color:var(--gold-600)}
-.why .eyebrow::before,.why .eyebrow::after{background:var(--gold-600)}
-.why .lead{color:#4a5472}
-.why h2 .gold-text{background:linear-gradient(120deg,#8a640f,#c99a2e,#8a640f);-webkit-background-clip:text;background-clip:text}
-.stories{display:grid;grid-template-columns:repeat(2,1fr);gap:28px;margin-top:64px}
-.story{background:#fff;border-radius:20px;padding:34px 34px 30px;border:1px solid #eadfbf;box-shadow:0 14px 40px rgba(20,32,63,.07);position:relative;transition:.35s}
-.story:hover{transform:translateY(-6px);box-shadow:0 24px 60px rgba(20,32,63,.14)}
-.story .time{display:inline-block;font-size:11px;letter-spacing:.22em;text-transform:uppercase;font-weight:700;color:var(--gold-600);margin-bottom:10px}
-.story h3{font-size:30px;color:var(--navy-800);margin-bottom:12px}
-.story .pain{font-family:var(--serif);font-style:italic;font-size:20px;color:#6a5a2c;border-left:3px solid var(--gold-500);padding-left:16px;margin-bottom:16px;line-height:1.4}
-.story p{font-size:15px;color:#3d4766}
-.story .fix{margin-top:16px;padding-top:14px;border-top:1px dashed #d9c991;font-size:14px;color:var(--navy-700);font-weight:500}
-.story .fix b{color:var(--gold-600)}
-.promise{margin-top:64px;border-radius:24px;padding:48px;background:linear-gradient(135deg,var(--navy-800),var(--navy-950));color:var(--ivory);display:grid;grid-template-columns:1fr 1fr;gap:46px;align-items:center;border:1px solid var(--gold-500)}
-.promise h3{font-size:38px;color:var(--gold-300);margin-bottom:12px}
-.promise p{color:var(--ivory-dim);font-size:16px}
-.checks{list-style:none;display:grid;gap:14px}
-.checks li{display:flex;gap:14px;font-size:15px}
-.checks li span{flex:none;width:26px;height:26px;border-radius:50%;background:var(--gold-grad);color:var(--navy-950);display:grid;place-items:center;font-size:13px;font-weight:800}
-
-/* Modules */
-.modules{background:var(--navy-900)}
-.mod-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:56px}
-.mod{padding:24px 24px;border-radius:14px;background:rgba(15,27,58,.7);border:1px solid rgba(201,154,46,.22);display:flex;gap:16px;align-items:flex-start;transition:.3s}
-.mod:hover{border-color:var(--gold-400);background:var(--navy-800)}
-.mod i{font-style:normal;font-size:24px;flex:none}
-.mod h4{font-family:var(--serif);font-size:21px;color:var(--gold-300);margin-bottom:3px;font-weight:600}
-.mod p{font-size:13.5px;color:var(--ivory-dim);line-height:1.5}
-
-/* Process */
-.process{background:var(--navy-950)}
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:60px;counter-reset:s}
-.step{text-align:center;padding:34px 20px;border-radius:18px;border:1px solid rgba(201,154,46,.25);background:linear-gradient(180deg,rgba(15,27,58,.8),transparent);position:relative}
-.step::before{counter-increment:s;content:"0" counter(s);font-family:var(--serif);font-size:58px;font-weight:700;display:block;background:var(--gold-grad);-webkit-background-clip:text;background-clip:text;color:transparent;line-height:1;margin-bottom:12px}
-.step h4{font-family:var(--serif);font-size:24px;margin-bottom:8px;color:var(--ivory)}
-.step p{font-size:14px;color:var(--ivory-dim)}
-
-/* Offer */
-.offer{padding:90px 0;background:var(--navy-900)}
-.offer-box{position:relative;border-radius:28px;padding:62px 50px;text-align:center;background:linear-gradient(135deg,#0f1b3a,#060b1a);border:1px solid var(--gold-500);overflow:hidden;box-shadow:0 0 90px rgba(201,154,46,.14)}
-.offer-box::before{content:"";position:absolute;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(230,193,90,.28),transparent 70%);top:-210px;left:50%;transform:translateX(-50%)}
-.offer-box>*{position:relative}
-.offer-box h2{font-size:clamp(32px,4.6vw,52px)}
-.pills{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:26px 0 36px}
-.pills span{padding:9px 20px;border-radius:999px;border:1px solid var(--gold-500);color:var(--gold-300);font-size:13.5px;background:rgba(201,154,46,.08)}
-
-/* Contact */
-.contact{background:var(--navy-950)}
-.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:56px}
-.c-card{padding:34px;border-radius:20px;border:1px solid rgba(201,154,46,.3);background:linear-gradient(160deg,var(--navy-800),var(--navy-950))}
-.c-card h3{font-size:28px;color:var(--gold-300);margin-bottom:18px}
-.row{display:flex;gap:14px;padding:13px 0;border-top:1px dashed rgba(201,154,46,.2);font-size:15px;color:var(--ivory-dim)}
-.row:first-of-type{border-top:0}
-.row b{color:var(--ivory);display:block;font-weight:600}
-.row a:hover{color:var(--gold-300)}
-.c-card .btn{margin-top:22px;width:100%;justify-content:center}
-
-footer{padding:40px 0;background:#04070f;border-top:1px solid rgba(201,154,46,.3);text-align:center;font-size:13px;color:var(--ivory-dim)}
-footer img{height:54px;margin:0 auto 16px}
-footer .gold-text{font-family:var(--serif);font-size:20px;font-style:italic}
-
-.wa-float{position:fixed;right:22px;bottom:22px;z-index:60;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.45);font-size:28px;transition:.3s}
-.wa-float:hover{transform:scale(1.1)}
-
-.reveal{opacity:0;transform:translateY(30px);transition:opacity .9s ease,transform .9s ease}
-.reveal.in{opacity:1;transform:none}
-@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.strip div{animation:none}html{scroll-behavior:auto}}
-
-@media (max-width:980px){
-  section{padding:80px 0}
-  .hero-grid,.promise,.contact-grid{grid-template-columns:1fr}
-  .grid-3,.stories,.mod-grid{grid-template-columns:1fr}
-  .steps{grid-template-columns:1fr 1fr}
-  .hero-card{max-width:420px}
-  .nav-links{position:fixed;inset:0 0 auto 0;top:62px;flex-direction:column;gap:0;background:rgba(6,11,26,.97);padding:10px 20px 24px;transform:translateY(-130%);transition:.35s;border-bottom:1px solid var(--gold-500)}
-  .nav-links.open{transform:none}
-  .nav-links a{padding:14px 0;width:100%;text-align:center}
-  .burger{display:block}
-  .promise{padding:32px 24px}
-  .offer-box{padding:44px 22px}
+body {
+    background: #0b1020;
+    color: white;
 }
-@media (max-width:520px){.steps{grid-template-columns:1fr}.nav-in img{height:38px}}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background: #11182b;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #7c8cff;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 15px;
+}
+
+nav a:hover {
+    color: #7c8cff;
+}
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 60px 10%;
+    background: radial-gradient(circle at top, #202c55, #0b1020 65%);
+}
+
+.hero h1 {
+    font-size: clamp(38px, 6vw, 65px);
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #8294ff;
+}
+
+.hero p {
+    color: #b8c0d8;
+    font-size: 18px;
+    max-width: 650px;
+    margin: auto;
+    line-height: 1.7;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 14px 30px;
+    background: #6478ff;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: .3s;
+}
+
+.btn:hover {
+    background: #8294ff;
+    transform: translateY(-3px);
+}
+
+section {
+    padding: 85px 8%;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 35px;
+    margin-bottom: 45px;
+}
+
+.about {
+    text-align: center;
+    max-width: 850px;
+    margin: auto;
+    color: #b8c0d8;
+    line-height: 1.8;
+}
+
+.services, .projects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: #151e34;
+    padding: 30px;
+    border: 1px solid #283451;
+    border-radius: 14px;
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    border-color: #7185ff;
+}
+
+.card h3 {
+    color: #8b9aff;
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: #b8c0d8;
+    line-height: 1.6;
+}
+
+.contact {
+    text-align: center;
+    background: #11182b;
+}
+
+.contact p {
+    color: #b8c0d8;
+    margin-top: 15px;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #9da8c5;
+    background: #080d19;
+}
+
+@media(max-width: 650px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 0 7px;
+        font-size: 13px;
+    }
+}
 </style>
 </head>
+
 <body>
 
-<nav id="nav">
-  <div class="wrap nav-in">
-    <a href="#top"><img src="assets/logo-light.png" alt="Arham Enterprise logo" /></a>
-    <button class="burger" id="burger" aria-label="Menu">☰</button>
-    <div class="nav-links" id="links">
-      <a href="#products">Products</a>
-      <a href="#demo">Live Demo</a>
-      <a href="#why">Why Us</a>
-      <a href="#modules">Features</a>
-      <a href="#contact">Contact</a>
-      <a href="#contact" class="btn btn-gold">Book Free Demo</a>
-    </div>
-  </div>
-</nav>
-
-<!-- HERO -->
-<header class="hero" id="top">
-  <div class="wrap hero-grid">
-    <div class="reveal">
-      <span class="eyebrow">Naranpura, Ahmedabad · Registered MSME</span>
-      <h1>Software that <em class="gold-text">serves</em> your business, the way you do.</h1>
-      <p class="lead">Restaurant POS &amp; kitchen software, table booking, and automobile purchase apps, built by a local team you can actually call. No ticket numbers. No waiting. Just people who fix things.</p>
-      <div class="cta-row">
-        <a class="btn btn-gold" href="#contact">Book a Free Live Demo</a>
-        <a class="btn btn-ghost" href="#demo">▶ Watch it in action</a>
-      </div>
-      <div class="trust">
-        <div><b>3</b> ready-to-use products</div>
-        <div><b>100%</b> custom-fit to your rules</div>
-        <div><b>On-site</b> + phone support</div>
-      </div>
-    </div>
-    <div class="hero-card reveal">
-      <div class="inner">
-        <img src="assets/logo-light.png" alt="Arham Enterprise" />
-        <div class="tag">Built with care. Backed by people.</div>
-      </div>
-    </div>
-  </div>
+<header>
+    <div class="logo">Arham Enterprise</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
 </header>
 
-<div class="strip" aria-hidden="true"><div>
-  <span>Restaurant POS</span>◆<span>Kitchen Display</span>◆<span>Table Booking</span>◆<span>Automobile Purchase App</span>◆<span>GST Billing</span>◆<span>Custom Development</span>◆
-  <span>Restaurant POS</span>◆<span>Kitchen Display</span>◆<span>Table Booking</span>◆<span>Automobile Purchase App</span>◆<span>GST Billing</span>◆<span>Custom Development</span>◆
-</div></div>
-
-<!-- PRODUCTS -->
-<section class="products" id="products">
-  <div class="wrap">
-    <div class="center reveal">
-      <span class="eyebrow">Our Products</span>
-      <h2>Three apps. <span class="gold-text">One trusted partner.</span></h2>
-      <p class="lead">Each product is built around how real owners, staff and customers behave, not how a brochure says they should.</p>
+<section class="hero" id="home">
+    <div>
+        <h1>Building the <span>Future</span><br>Through Technology</h1>
+        <p>
+            We are a technology-driven startup creating innovative
+            digital solutions that help businesses grow, scale and succeed.
+        </p>
+        <a href="#projects" class="btn">Explore Our Work</a>
     </div>
-    <div class="grid-3">
-      <article class="product reveal">
-        <span class="flag">Flagship</span>
-        <div class="ico">🍽️</div>
-        <h3>Restro POS &amp; Kitchen Suite</h3>
-        <p>Fast counter billing, live KOT and complete control of your outlet, from café to cloud kitchen.</p>
-        <ul>
-          <li>3-click GST / non-GST billing</li>
-          <li>Live Kitchen Display &amp; KOT app</li>
-          <li>Recipe-based stock deduction</li>
-          <li>Owner admin panel &amp; reports</li>
-        </ul>
-      </article>
-      <article class="product reveal">
-        <div class="ico">📅</div>
-        <h3>Booking App</h3>
-        <p>Let guests reserve a table in seconds, while you see every booking in one calm, organised view.</p>
-        <ul>
-          <li>Simple table &amp; slot reservations</li>
-          <li>Fewer phone calls, fewer no-shows</li>
-          <li>Linked with your dine-in floor</li>
-          <li>Works smoothly on mobile</li>
-        </ul>
-      </article>
-      <article class="product reveal">
-        <div class="ico">🚗</div>
-        <h3>Automobile Purchase App</h3>
-        <p>A clear, trustworthy buying journey for vehicle buyers and dealers, from first look to final enquiry.</p>
-        <ul>
-          <li>Browse &amp; compare vehicles easily</li>
-          <li>Direct enquiry to the dealer</li>
-          <li>Built to match your showroom</li>
-          <li>Custom workflow on request</li>
-        </ul>
-      </article>
-    </div>
-  </div>
 </section>
 
-<hr class="divider">
-
-<!-- DEMO VIDEO -->
-<section class="demo" id="demo">
-  <div class="wrap">
-    <div class="center reveal">
-      <span class="eyebrow">See It Live</span>
-      <h2>The Restro POS, <span class="gold-text">in action</span></h2>
-      <p class="lead">Watch how an order travels from the counter to the kitchen and into your daily report, without a single shout across the room.</p>
-    </div>
-    <div class="video-frame reveal">
-      <video controls preload="metadata" poster="assets/poster.jpg" playsinline>
-        <source src="assets/pos-demo.mp4" type="video/mp4" />
-        Your browser does not support the video tag.
-      </video>
-    </div>
-    <p class="video-cap reveal">“If it saves your staff one argument a day, it has already paid for itself.”</p>
-  </div>
+<section id="about">
+    <h2 class="section-title">About Our Startup</h2>
+    <p class="about">
+        Arham Enterprise is an innovative technology startup focused on
+        developing modern software, web applications and digital
+        experiences. Our mission is to transform ideas into powerful
+        digital products using creativity and technology.
+    </p>
 </section>
 
-<!-- WHY PEOPLE USE -->
-<section class="why" id="why">
-  <div class="wrap">
-    <div class="center reveal">
-      <span class="eyebrow">Why People Choose Us</span>
-      <h2>Because running a restaurant is <span class="gold-text">human work.</span></h2>
-      <p class="lead">Behind every bill is a tired cashier, a hurried chef and an owner who wants to go home on time. We built our software around these moments, not around features.</p>
-    </div>
+<section id="services">
+    <h2 class="section-title">Our Services</h2>
 
-    <div class="stories">
-      <div class="story reveal">
-        <span class="time">☀ 7:30 AM · Before opening</span>
-        <h3>“Did we order tomatoes yesterday?”</h3>
-        <div class="pain">The owner counts stock by memory, and something is always missing by lunch.</div>
-        <p>Every dish sold quietly reduces your raw material. You open the app and see what is low before the supplier’s shop closes, not after the guest is told “sorry, not available”.</p>
-        <div class="fix"><b>Smart Stock &amp; Recipe Tracking</b> gives you low-stock alerts and fewer pilferage worries.</div>
-      </div>
-      <div class="story reveal">
-        <span class="time">🍛 1:15 PM · Lunch rush</span>
-        <h3>The queue is out the door</h3>
-        <div class="pain">Three tables ordering, two takeaways, and the billing screen is hanging.</div>
-        <p>Your cashier shouldn’t have to fight the software while customers watch. Bills go out in about three clicks, and the KOT prints in the kitchen before the guest finishes saying “and one more lassi”.</p>
-        <div class="fix"><b>3-Click Fast Billing &amp; KOT</b> keeps counters calm at peak hours.</div>
-      </div>
-      <div class="story reveal">
-        <span class="time">👨‍🍳 8:40 PM · Kitchen &amp; floor</span>
-        <h3>“I never got that order!”</h3>
-        <div class="pain">The captain and chef both think the other one is wrong, and the guest is waiting.</div>
-        <p>When everyone sees the same live order queue, the blame game ends. Captains know table status; chefs know what’s next; nobody has to run around with paper slips.</p>
-        <div class="fix"><b>Live Kitchen Display</b> brings peace between the floor and the kitchen.</div>
-      </div>
-      <div class="story reveal">
-        <span class="time">🌙 11:30 PM · Closing time</span>
-        <h3>Home on time, with the numbers done</h3>
-        <div class="pain">Hours of adding up cash, UPI and card slips after a long day.</div>
-        <p>Cash, UPI, card and GST are already summed. Item-wise sales, expenses and profit are one tap away, even from home. You close the shutter, not a notebook.</p>
-        <div class="fix"><b>Daily Reports &amp; Owner Panel</b> give you your evenings back.</div>
-      </div>
-    </div>
+    <div class="services">
+        <div class="card">
+            <h3>Web Development</h3>
+            <p>Modern, responsive and scalable websites for businesses.</p>
+        </div>
 
-    <div class="promise reveal">
-      <div>
-        <h3>The Arham promise: a real person on the other end.</h3>
-        <p>Software is only as good as the help behind it. When something needs changing, you speak to the developer who built it, in your language, in your city.</p>
-      </div>
-      <ul class="checks">
-        <li><span>✓</span><div><b>Your rules, your way.</b> Custom bill format, combo rule or WhatsApp report? We build it for you.</div></li>
-        <li><span>✓</span><div><b>We do the heavy lifting.</b> Free menu upload so you start on day one, not day thirty.</div></li>
-        <li><span>✓</span><div><b>We show up.</b> On-site visits and phone support, not just a help-desk email.</div></li>
-        <li><span>✓</span><div><b>Try before you trust.</b> A free live counter demo, with no pressure.</div></li>
-      </ul>
+        <div class="card">
+            <h3>Mobile Applications</h3>
+            <p>Smart mobile applications designed for better user experiences.</p>
+        </div>
+
+        <div class="card">
+            <h3>AI Solutions</h3>
+            <p>Intelligent automation and AI-powered business solutions.</p>
+        </div>
+
+        <div class="card">
+            <h3>UI/UX Design</h3>
+            <p>Creative and user-friendly digital product experiences.</p>
+        </div>
     </div>
-  </div>
 </section>
 
-<!-- MODULES -->
-<section class="modules" id="modules">
-  <div class="wrap">
-    <div class="center reveal">
-      <span class="eyebrow">Complete System Modules</span>
-      <h2>Everything your outlet needs, <span class="gold-text">under one roof</span></h2>
+<section id="projects">
+    <h2 class="section-title">Featured Projects</h2>
+
+    <div class="projects">
+        <div class="card">
+            <h3>Project One</h3>
+            <p>A smart business management platform.</p>
+            <a href="#" class="btn">View Project</a>
+        </div>
+
+        <div class="card">
+            <h3>Project Two</h3>
+            <p>An innovative e-commerce web application.</p>
+            <a href="#" class="btn">View Project</a>
+        </div>
+
+        <div class="card">
+            <h3>Project Three</h3>
+            <p>An AI-powered productivity solution.</p>
+            <a href="#" class="btn">View Project</a>
+        </div>
     </div>
-    <div class="mod-grid">
-      <div class="mod reveal"><i>🪑</i><div><h4>Table Management</h4><p>Dine-in, takeaway and delivery handled together.</p></div></div>
-      <div class="mod reveal"><i>🖨️</i><div><h4>Hardware Support</h4><p>Thermal printer, barcode scanner and cash drawer.</p></div></div>
-      <div class="mod reveal"><i>🔐</i><div><h4>Role-Based Logins</h4><p>Separate access for cashier, captain and kitchen.</p></div></div>
-      <div class="mod reveal"><i>💳</i><div><h4>Payment &amp; GST Reports</h4><p>Daily cash, UPI, card and GST summaries.</p></div></div>
-      <div class="mod reveal"><i>📈</i><div><h4>Sales &amp; Profit</h4><p>Item-wise sales, profit and expense tracking.</p></div></div>
-      <div class="mod reveal"><i>👑</i><div><h4>Owner Admin Panel</h4><p>Full business control, wherever you are.</p></div></div>
-    </div>
-  </div>
 </section>
 
-<!-- PROCESS -->
-<section class="process">
-  <div class="wrap">
-    <div class="center reveal">
-      <span class="eyebrow">How We Work</span>
-      <h2>From “hello” to <span class="gold-text">first bill</span> in four steps</h2>
-    </div>
-    <div class="steps">
-      <div class="step reveal"><h4>Free Demo</h4><p>We bring a live counter demo to your outlet or show it online.</p></div>
-      <div class="step reveal"><h4>Menu &amp; Setup</h4><p>We upload your full menu and match your bill format and rules.</p></div>
-      <div class="step reveal"><h4>Training</h4><p>Your cashier, captain and chef learn it hands-on, in simple words.</p></div>
-      <div class="step reveal"><h4>Go Live + Support</h4><p>We stay with you on-site and on the phone after launch.</p></div>
-    </div>
-  </div>
-</section>
-
-<!-- OFFER -->
-<section class="offer">
-  <div class="wrap">
-    <div class="offer-box reveal">
-      <span class="eyebrow">🎁 Special Local Business Launch Package</span>
-      <h2>Start with a <span class="gold-text">free demo.</span> Decide when you’re sure.</h2>
-      <div class="pills"><span>Free Live Counter Demo</span><span>Free Full Menu Upload</span><span>Dedicated On-Site Support</span><span>Phone Support</span></div>
-      <a class="btn btn-gold" href="https://wa.me/919601124489?text=Hello%20Arham%20Enterprise%2C%20I%20would%20like%20to%20book%20a%20free%20demo." target="_blank" rel="noopener">Book Free Demo on WhatsApp</a>
-    </div>
-  </div>
-</section>
-
-<!-- CONTACT -->
 <section class="contact" id="contact">
-  <div class="wrap">
-    <div class="center reveal">
-      <span class="eyebrow">Get In Touch</span>
-      <h2>Let’s talk, <span class="gold-text">like neighbours.</span></h2>
-      <p class="lead">Call, message or drop in. We’re based right here in Naranpura, Ahmedabad.</p>
-    </div>
-    <div class="contact-grid">
-      <div class="c-card reveal">
-        <h3>Contact</h3>
-        <div class="row"><span>📞</span><div><b>Call / WhatsApp</b><a href="tel:+919601124489">+91 96011 24489</a></div></div>
-        <div class="row"><span>✉️</span><div><b>Email</b><a href="mailto:samarthvakharia@gmail.com">samarthvakharia@gmail.com</a></div></div>
-        <div class="row"><span>📍</span><div><b>Location</b>Naranpura, Ahmedabad</div></div>
-        <a class="btn btn-gold" href="https://wa.me/919601124489" target="_blank" rel="noopener">Chat on WhatsApp</a>
-      </div>
-      <div class="c-card reveal">
-        <h3>Business Details</h3>
-        <div class="row"><span>🏢</span><div><b>Arham Enterprise</b>Registered MSME (Udyam)</div></div>
-        <div class="row"><span>🧾</span><div><b>GSTIN</b>24ARZPV0403A1ZX</div></div>
-        <div class="row"><span>🛠️</span><div><b>What we do</b>Restaurant POS, booking &amp; automobile purchase apps, with custom development</div></div>
-        <a class="btn btn-ghost" href="mailto:samarthvakharia@gmail.com?subject=Demo%20request">Email Us</a>
-      </div>
-    </div>
-  </div>
+    <h2 class="section-title">Let's Build Something Great</h2>
+    <p>Have an idea? Let's turn it into reality.</p>
+    <a href="mailto:hello@example.com" class="btn">
+        Contact Us
+    </a>
 </section>
 
 <footer>
-  <div class="wrap">
-    <img src="assets/logo-light.png" alt="Arham Enterprise" />
-    <div class="gold-text">Software with a human touch.</div>
-    <p style="margin-top:12px">© <span id="yr"></span> Arham Enterprise · GSTIN 24ARZPV0403A1ZX · Naranpura, Ahmedabad</p>
-  </div>
+    <p>© 2027 Arham Enterprise. All Rights Reserved.</p>
+    <p>Built with passion and technology.</p>
 </footer>
 
-<a class="wa-float" href="https://wa.me/919601124489" target="_blank" rel="noopener" aria-label="WhatsApp">💬</a>
-
-<script>
-document.getElementById('yr').textContent=new Date().getFullYear();
-const nav=document.getElementById('nav'),links=document.getElementById('links');
-addEventListener('scroll',()=>nav.classList.toggle('scrolled',scrollY>40));
-document.getElementById('burger').onclick=()=>links.classList.toggle('open');
-links.querySelectorAll('a').forEach(a=>a.onclick=()=>links.classList.remove('open'));
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
-document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
-</script>
 </body>
 </html>
